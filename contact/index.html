@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tim Konopacki, Ordino Technologies</title>
+<meta name="description" content="Founder of Ordino Technologies. Save my contact, or call, text or email me.">
+<!-- Holds a personal phone number: keep it out of search, and don't link to it from the rest of the site. -->
+<meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tim Konopacki, Ordino Technologies">
+<meta property="og:description" content="Founder of Ordino Technologies. Save my contact, or call, text or email me.">
+<meta property="og:url" content="https://ordinotech.com/contact">
+<meta property="og:image" content="https://ordinotech.com/contact/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Tim Konopacki's Ordino business card">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#e9eee1" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1f1f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e3f3f'/%3E%3Crect x='14' y='14' width='16' height='16' rx='4' fill='%23eef1e6'/%3E%3Crect x='34' y='14' width='16' height='16' rx='4' fill='%23eef1e6'/%3E%3Crect x='14' y='34' width='16' height='16' rx='4' fill='%23eef1e6'/%3E%3Crect x='34' y='34' width='16' height='16' rx='4' fill='%23e8a33d'/%3E%3C/svg%3E">
+<link rel="preload" href="/contact/manrope-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* IDEA: Ordino's compartments mark, used as the layout. The card on top, then tidy compartments, and the one amber one is Save contact.
+   Same colours and type as ordinotech.com. Fonts and pictures are served from here, so the page calls no other site. */
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url(/contact/manrope-500.woff2) format("woff2")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url(/contact/manrope-700.woff2) format("woff2")}
+:root{color-scheme:light dark;--paper:#e9eee1;--card:#f6f8f1;--ink:#0f2626;--soft:#4a5f5c;--line:#d3dccb;--amber:#e8a33d;--deep2:#0a2f2f;--edge:rgba(15,38,38,.08);--shade:rgba(10,47,47,.28)}
+@media (prefers-color-scheme:dark){:root{--paper:#0b1f1f;--card:#123030;--ink:#e9eee1;--soft:#a9bbb6;--line:#21403f;--edge:rgba(238,241,230,.16);--shade:rgba(0,0,0,.5)}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;background:var(--paper);color:var(--ink);font:500 16px/1.4 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+main{max-width:472px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 20px max(32px,env(safe-area-inset-bottom))}
+h1{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:4px}
+
+/* the card: both sides show, one under the other, until the script turns it into a card that flips */
+.card{display:block;width:100%;margin:0;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:center}
+.side{display:block;border-radius:7.14%/12.5%;box-shadow:0 0 0 1px var(--edge),0 14px 30px -12px var(--shade)}
+.side+.side{margin-top:16px}
+.side img{display:block;width:100%;height:auto}
+.hint{display:none;margin:18px 0;font-size:15px;color:var(--soft)}
+.flips .card{cursor:pointer;touch-action:manipulation;-webkit-perspective:1200px;perspective:1200px;border-radius:26px}
+.flips .turn{display:block;position:relative;-webkit-transform-style:preserve-3d;transform-style:preserve-3d;transition:transform .6s cubic-bezier(.3,.7,.2,1)}
+.flips .side{-webkit-backface-visibility:hidden;backface-visibility:hidden}
+.flips .back{position:absolute;inset:0;margin:0;transform:rotateY(180deg)}
+.flips .card[aria-pressed=true] .turn{transform:rotateY(180deg)}
+.flips .hint{display:block}
+@media (prefers-reduced-motion:reduce){.flips .turn{transition:none}}
+
+.save{display:flex;align-items:center;justify-content:center;gap:10px;min-height:64px;margin-top:18px;border-radius:18px;background:var(--amber);color:var(--deep2);font-size:19px;font-weight:700;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.flips .save{margin-top:0}
+.save:active,.ways a:active{opacity:.8}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 0;padding:0;list-style:none}
+.ways a{display:block;height:100%;padding:14px;border-radius:18px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none}
+.ways svg{display:block;width:24px;height:24px;margin-bottom:12px}
+.ways b{display:block;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.ways span{display:block;font-size:13px;font-size:clamp(12px,3.4vw,14px);color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+  <h1>Tim Konopacki, Founder of Ordino Technologies</h1>
+
+  <button class="card" type="button" id="card">
+    <span class="turn">
+      <span class="side front"><img src="/contact/card-front.webp" width="1200" height="686" alt="Front of the card: Tim Konopacki, Founder, Ordino Technologies"></span>
+      <span class="side back"><img src="/contact/card-back.webp" width="1200" height="686" alt="Back of the card: ordino. Everyday routines, set in order."></span>
+    </span>
+    <span class="hint">Tap the card to turn it over</span>
+  </button>
+
+  <!-- To change what gets saved, replace tim-konopacki.vcf. No "download" attribute: on an iPhone it would send the file to Files instead of opening the contact. -->
+  <a class="save" href="/contact/tim-konopacki.vcf" type="text/vcard" rel="nofollow">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="24" height="24" aria-hidden="true"><circle cx="10" cy="8" r="4"/><path d="M3 20c0-3.9 3.1-6 7-6 1.5 0 2.9.3 4 .9M18 14v6M15 17h6"/></svg>
+    Save contact
+  </a>
+
+  <ul class="ways">
+    <li><a href="tel:+18477324331">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      <b>Call</b><span>847-732-4331</span></a></li>
+    <li><a href="sms:+18477324331">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 4v-4H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+      <b>Text</b><span>847-732-4331</span></a></li>
+    <li><a href="mailto:tim@ordinotech.com">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M4 7l8 6 8-6"/></svg>
+      <b>Email</b><span>tim@<wbr>ordinotech.com</span></a></li>
+    <li><a href="https://ordinotech.com/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>
+      <b>Website</b><span>ordinotech.com</span></a></li>
+  </ul>
+</main>
+<script>
+(function(){
+  var card=document.getElementById('card');
+  document.documentElement.className='flips';
+  card.setAttribute('aria-pressed','false');
+  card.addEventListener('click',function(){
+    card.setAttribute('aria-pressed',card.getAttribute('aria-pressed')==='true'?'false':'true');
+  });
+})();
+</script>
+</body>
+</html>
